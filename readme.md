@@ -15,10 +15,3 @@ Un Sistema de Detección de Intrusos (IDS) ligero desarrollado en Python. Monito
 * Python 3
 * Librerías: `requests`, `urllib`, `time`
 * Linux (Ubuntu Server) / Apache2
-
-## ⚙️ Instalación y Uso
-
-1. Clonar el repositorio:
-   ```bash
-   git clone [https://github.com/oscartpdev/SecurityBot.git](https://github.com/oscartpdev/SecurityBot.git)
-   cd SentinelBot
